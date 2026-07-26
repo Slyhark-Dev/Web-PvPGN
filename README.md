@@ -1,4 +1,4 @@
-# Web PvPGN
+
 <img width="1024" height="74" alt="banner" src="https://github.com/user-attachments/assets/2e63a285-5e4c-488c-a47a-16514fdab82f" />
 
 Descripción de tu plataforma web.
