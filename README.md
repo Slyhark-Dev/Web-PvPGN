@@ -10,4 +10,6 @@ Descripción de tu plataforma web.
 * **Apache:** 2.4.53 o superior
 * CSS
 * JavaScript
+
+[Ver repositorio en GitHub](https://github.com/Slyhark-Dev/Web-PvPGN)
 <img width="1018" height="729" alt="image" src="https://github.com/user-attachments/assets/01cddd59-2796-4b75-a19f-b783e6d7666e" />
