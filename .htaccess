@@ -1,0 +1,15 @@
+RewriteEngine On
+RewriteBase /pvpgn/
+
+# ── Quitar barra final ─────────────────────────────────────────────────────
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)/$ /pvpgn/$1 [R=301,L]
+
+# ── Redirigir .php → sin .php (301 para SEO) ──────────────────────────────
+RewriteCond %{THE_REQUEST} \s/pvpgn/([^.]+)\.php [NC]
+RewriteRule ^ /%1? [R=301,L]
+
+# ── Servir archivos sin .php internamente ─────────────────────────────────
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.php -f
+RewriteRule ^([^.]+)$ $1.php [L]
