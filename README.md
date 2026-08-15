@@ -11,3 +11,17 @@ Descripción para tu plataforma web usando pvpgn.
 * CSS
 * JavaScript
 
+## Características
+- Ladder/ranking de jugadores
+- Perfil de jugador
+- Lobby de partidas
+- Página de campeones
+- Geolocalización
+
+## Instalación
+1. Copia los archivos en tu servidor Apache
+2. Configura `config.php` con los datos de tu servidor PvPGN
+3. Accede desde el navegador
+
+## Basado en
+Plantilla web desarrollada por Slyhark-Dev para servidores PvPGN-PRO.
